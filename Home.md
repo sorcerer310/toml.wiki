@@ -1,0 +1,4 @@
+Welcome to the toml wiki!
+此项目是heka项目构建依赖的一个项目，需要在heka源码的中cmake/externals.cmake文件中替换bbangert的toml内容
+1）heka源码中cmake/externals.cmake中查找bbangert，github下载地址替换为
+git_clone(https://github.com/sorcerer310/toml a2063ce2e5cf10e54ab24075840593d60f59b611)
